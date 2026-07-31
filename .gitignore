@@ -1,0 +1,19 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# NuGet packages (will be restored)
+packages/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# User-specific appsettings
+appsettings.Development.json
